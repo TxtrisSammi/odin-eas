@@ -13,6 +13,7 @@ function createGrid(n) {
         }
     }
 }
+createGrid(16);
 
 // Color square
 function color(event) {
