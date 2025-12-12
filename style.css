@@ -1,0 +1,38 @@
+* {
+    background-color: purple;
+    font-family: sans-serif;
+}
+
+h1 {
+    font-size: 50px;
+    text-align: center;
+}
+
+button {
+    background-color: rgb(201, 129, 201);
+    width: 100px;
+    height: 30px;
+}
+
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 960px;
+    margin: 0px, 0px;
+    justify-content: center;
+    align-content: center;
+    aspect-ratio: 1;
+    
+}
+
+div {
+    border: 1px;
+    margin: 0px,0px;
+    aspect-ratio: 1;
+    border-style: solid;
+    border-color: #000000;
+}
+
+.grid.colored {
+    background-color: black;
+}
