@@ -14,25 +14,27 @@ button {
     height: 30px;
 }
 
+.buttons {
+    margin-bottom: 15px;
+}
+
 #container {
     display: flex;
     flex-wrap: wrap;
     width: 960px;
-    margin: 0px, 0px;
+    margin: 0px;
+    align-self: center;
     justify-content: center;
     align-content: center;
     aspect-ratio: 1;
-    
+    border: 1px;
+    border-style: solid;
 }
 
-div {
+.grid {
     border: 1px;
     margin: 0px,0px;
     aspect-ratio: 1;
     border-style: solid;
     border-color: #000000;
-}
-
-.grid.colored {
-    background-color: black;
 }
